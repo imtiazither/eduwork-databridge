@@ -5,7 +5,6 @@ import tomllib
 import zipfile
 from pathlib import Path
 
-
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
