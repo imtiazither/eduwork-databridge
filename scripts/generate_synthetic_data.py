@@ -4,7 +4,6 @@ from typing import cast
 
 from eduwork_databridge.synthetic import PresetName, generate_dataset, verify_manifest
 
-
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Generate deterministic EduWork synthetic sources."
