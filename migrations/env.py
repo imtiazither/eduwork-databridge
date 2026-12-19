@@ -14,7 +14,6 @@ database_url = os.getenv("EDUWORK_DATABASE_URL", get_settings().database_url)
 config.set_main_option("sqlalchemy.url", database_url)
 target_metadata = Base.metadata
 
-
 def run_migrations_offline() -> None:
     context.configure(
         url=config.get_main_option("sqlalchemy.url"),
