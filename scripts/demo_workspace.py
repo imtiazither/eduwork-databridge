@@ -11,7 +11,6 @@ from pathlib import Path
 
 MARKER = {"kind": "eduwork-synthetic-demo", "format": 1}
 
-
 class DemoWorkspace:
     def __init__(self, root: Path, name: str = "quickstart") -> None:
         if not re.fullmatch(r"[a-z][a-z0-9-]{0,39}", name):
